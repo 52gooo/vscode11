@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京东商品导购</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #fff;
+      color: #333;
+      font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    }
+
+    .shopping-guide {
+      width: min(740px, 100%);
+      height: 620px;
+      padding: 24px 28px;
+      border: 2px solid #0099ff;
+      border-radius: 15px;
+    }
+
+    h1 {
+      margin: 0 0 30px;
+      color: #f00;
+      font-size: 28px;
+      line-height: 40px;
+      text-align: center;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 180px);
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .product {
+      width: 180px;
+      height: 190px;
+      overflow: hidden;
+      border: 10px groove #9966cc;
+      background: #fff;
+      box-shadow: 5px 5px 8px #ccc;
+      transition: border-color 150ms ease;
+    }
+
+    .product:hover {
+      border-style: dashed;
+      border-color: #9999cc;
+    }
+
+    .product img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 16px;
+      }
+
+      .shopping-guide {
+        height: auto;
+        min-height: 620px;
+        padding: 24px 16px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 180px));
+        gap: 20px 12px;
+      }
+
+      .product {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 18 / 19;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .product-grid {
+        grid-template-columns: minmax(0, 180px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shopping-guide">
+    <h1>京东商品导购</h1>
+    <section class="product-grid" aria-label="推荐商品">
+      <article class="product">
+        <img src="image/image5-2-1.jpg" alt="麦包包 Vinhas 单肩包，领券满减，¥128">
+      </article>
+      <article class="product">
+        <img src="image/image5-2-2.jpg" alt="优购 adidas 休闲鞋，限时抢购，¥365">
+      </article>
+      <article class="product">
+        <img src="image/image5-2-3.jpg" alt="优购 NB 女子复古鞋，限时抢购，¥299">
+      </article>
+      <article class="product">
+        <img src="image/image5-2-4.jpg" alt="优购 VANS 女子硫化鞋，限时抢购，¥280">
+      </article>
+      <article class="product">
+        <img src="image/image5-2-5.jpg" alt="优购 匡威经典低帮鞋，限时抢购，¥199">
+      </article>
+      <article class="product">
+        <img src="image/image5-2-6.jpg" alt="优购 Belle 羊皮女鞋，限时抢购，¥398">
+      </article>
+    </section>
+  </main>
+</body>
+</html>

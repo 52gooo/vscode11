@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爱宠知识</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 8px;
+      background: #f3f3f3;
+      font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      color: #333;
+    }
+
+    .knowledge-card {
+      width: 488px;
+      height: 574px;
+      margin: 0 auto;
+      padding: 24px 26px 26px;
+      border-radius: 17px;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 255, 255, .09), transparent 30%),
+        linear-gradient(135deg, #8bdc4a 0%, #77c92f 100%);
+      box-shadow: 0 18px 24px rgba(0, 0, 0, .16);
+    }
+
+    h1 {
+      position: relative;
+      height: 54px;
+      margin: 0;
+      padding-left: 40px;
+      color: #fff;
+      font-size: 32px;
+      line-height: 54px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    h1::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 10px;
+      width: 3px;
+      height: 35px;
+      background: #fff;
+      box-shadow: 0 0 1px rgba(255,255,255,.5);
+    }
+
+    .list-box {
+      height: 486px;
+      margin: 7px 1px 0;
+      padding: 2px 28px 0;
+      background: rgba(255, 255, 255, .97);
+      box-shadow: 0 5px 18px rgba(71, 119, 39, .24);
+    }
+
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    li {
+      height: 48px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px dashed #c6c6c6;
+      font-size: 17px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    li:last-child { border-bottom: none; }
+
+    li::before {
+      content: "🐾";
+      flex: none;
+      color: #84bd3e;
+      font-family: "Segoe UI Symbol", sans-serif;
+      font-size: 18px;
+      filter: grayscale(.15) sepia(.2) saturate(.8);
+      transform: rotate(-12deg);
+    }
+
+    li.active {
+      height: 54px;
+      align-items: flex-start;
+      padding-top: 11px;
+      color: #6a9f30;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    li.active::before { margin-top: 1px; }
+
+    li.active::after {
+      content: "";
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <main class="knowledge-card">
+    <h1>爱宠知识</h1>
+    <div class="list-box">
+      <ul>
+        <li>养狗比养猫对健康更有利</li>
+        <li class="active">日本正宗柴犬竟相，你怎么看柴犬？</li>
+        <li>狗狗歌曲 《新年旺旺》</li>
+        <li>带宠兜风，开车带宠需要注意什么？</li>
+        <li>【爆笑】这狗狗太不给力了！</li>
+        <li>狗狗与男童相同着装拍有爱造型照</li>
+        <li>狗狗各个阶段健康大事件</li>
+        <li>调皮宠物狗陷在沙发里的搞笑瞬间</li>
+        <li>为什么每次大小便后，会用脚踢土？</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
